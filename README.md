@@ -1,4 +1,4 @@
-# Capa do Meu Álbum — Deus guia sempre
+# Capa do Meu Álbum 
 
 Projeto escolar de identidade visual. A proposta é expressar ideias e valores por meio de cores, composição e tipografia.
 
